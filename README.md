@@ -17,7 +17,7 @@ Screen a person or a company against sanctions and politically exposed person (P
 ## Installation
 
 ```bash
-npm install ohmyfin
+npm install github:ohmyfin/ohmyfin-node
 ```
 
 ## Quick Start
