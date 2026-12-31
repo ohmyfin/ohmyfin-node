@@ -1,6 +1,5 @@
 # Ohmyfin Node.js SDK
 
-[![npm version](https://img.shields.io/npm/v/ohmyfin.svg)](https://www.npmjs.com/package/ohmyfin)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Sanctions screening and payment checks from Node.js: the official SDK for the [Ohmyfin API](https://ohmyfin.ai/sanctions-screening).
