@@ -1,7 +1,7 @@
 {
   "name": "ohmyfin",
-  "version": "1.0.0",
-  "description": "Official Node.js SDK for Ohmyfin API - SWIFT transaction tracking, validation, and SSI data (previously known as TrackMySwift)",
+  "version": "1.1.0",
+  "description": "Sanctions screening and payment checks from Node.js: the official Ohmyfin SDK. Screen a name against sanctions and PEP lists, check a payment before you send it.",
   "main": "index.js",
   "types": "index.d.ts",
   "scripts": {
@@ -12,6 +12,11 @@
     "url": "git+https://github.com/ohmyfin/ohmyfin-node.git"
   },
   "keywords": [
+    "sanctions",
+    "sanctions-screening",
+    "aml",
+    "pep",
+    "compliance",
     "ohmyfin",
     "swift",
     "swift-code",
@@ -30,9 +35,13 @@
   "bugs": {
     "url": "https://github.com/ohmyfin/ohmyfin-node/issues"
   },
-  "homepage": "https://ohmyfin.ai",
+  "homepage": "https://ohmyfin.ai/sanctions-screening",
   "engines": {
     "node": ">=14.0.0"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ]
 }
